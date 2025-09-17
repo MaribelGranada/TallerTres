@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TallerTres", "TallerTres.csproj", "{AAB964B6-F525-1DD7-01E4-D4B451962971}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAB964B6-F525-1DD7-01E4-D4B451962971}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAB964B6-F525-1DD7-01E4-D4B451962971}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAB964B6-F525-1DD7-01E4-D4B451962971}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAB964B6-F525-1DD7-01E4-D4B451962971}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7629A99B-44FC-4426-A1D8-4F35E97F5F7F}
+	EndGlobalSection
+EndGlobal

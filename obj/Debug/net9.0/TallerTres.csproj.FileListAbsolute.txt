@@ -1,0 +1,14 @@
+C:\Users\PC_WIM11\TallerTres\bin\Debug\net9.0\TallerTres.exe
+C:\Users\PC_WIM11\TallerTres\bin\Debug\net9.0\TallerTres.deps.json
+C:\Users\PC_WIM11\TallerTres\bin\Debug\net9.0\TallerTres.runtimeconfig.json
+C:\Users\PC_WIM11\TallerTres\bin\Debug\net9.0\TallerTres.dll
+C:\Users\PC_WIM11\TallerTres\bin\Debug\net9.0\TallerTres.pdb
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\TallerTres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\TallerTres.AssemblyInfoInputs.cache
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\TallerTres.AssemblyInfo.cs
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\TallerTres.csproj.CoreCompileInputs.cache
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\TallerTres.dll
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\refint\TallerTres.dll
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\TallerTres.pdb
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\TallerTres.genruntimeconfig.cache
+C:\Users\PC_WIM11\TallerTres\obj\Debug\net9.0\ref\TallerTres.dll
